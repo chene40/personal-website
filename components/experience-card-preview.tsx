@@ -19,8 +19,7 @@ export default function ExperienceCardPreview({
 
   const { companyData, imageData, idTag } = experience;
 
-  const { company, jobTitle, description, techStack, companyLink } =
-    companyData;
+  const { company, jobTitle, description, companyLink } = companyData;
   const { url, alt } = imageData;
 
   return (
@@ -47,20 +46,7 @@ export default function ExperienceCardPreview({
           />
         </Link>
       </div>
-      <p className="h-full p-4 text-black">{description}</p>
-      <div className="h-1/6 flex items-center justify-center flex-wrap gap-4 mb-4 mx-4">
-        {techStack!.map((icon, index) => {
-          return (
-            <Image
-              src={icons[icon]}
-              alt={icon}
-              key={index}
-              width={40}
-              height={40}
-            />
-          );
-        })}
-      </div>
+      <p className="h-full p-4 text-black min-h-20">{description}</p>
       <Link
         href={`/experiences/#${idTag}`}
         className="flex w-full h-16 rounded-b-3xl justify-center items-center bg-cyan-900 active:bg-cyan-950 text-center text-white"

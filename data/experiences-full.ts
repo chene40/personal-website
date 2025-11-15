@@ -1,6 +1,41 @@
 const experiencesFull = [
   {
     companyData: {
+      company: "Temporal Technologies",
+      jobTitle: "Software Engineer",
+      description: `On the Cloud team, I focus mainly on backend development, distributed systems, and concurrency to support onboarding/offboarding, billing/metering, pricing, and the Cloud Nexus platform. I worked across a diverse set of tools and architectures, including Go, Temporal, AWS services (S3, Kinesis, Firehose, Redshift), PostgreSQL, CI/CD pipelines, canaries, and observability with Prometheus and Grafana. The role also involved integrating third-party applications like Stripe, AWS Marketplace, Pylon, Metronome, Segment, and Amplitude, providing hands-on experience with scalable cloud systems.`,
+      techStack: ["go", "aws"],
+      companyLink: "https://temporal.io/",
+      date: "2025",
+    },
+    imageData: {
+      url: "/company/TemporalTechnologies.svg",
+      alt: "Temporal Technologies Logo",
+    },
+    tasks: ["Crafting..."],
+    idTag: "Temporal Technologies",
+  },
+  {
+    companyData: {
+      company: "Arctic Wolf Networks",
+      jobTitle: "Software Developer Intern",
+      description: `This role involved close collaboration with support services (S2) and internal product teams to enhance Arctic Wolf’s internal tooling ecosystem. I designed and developed a full-stack Chrome extension for Zendesk integration, enabling the team to efficiently troubleshoot and manage ticketing issues, including penetration testing, active investigations, and other ticket classifications. The project covered end-to-end development with React and TypeScript on the frontend, Python and Go on the backend, and cloud infrastructure automation leveraging AWS services (S3, CloudFront, CloudFormation) and Kubernetes to streamline deployment and distribution. This experience deepened my expertise in full-stack development and enterprise tooling.`,
+      techStack: ["react", "go", "python", "aws"],
+      companyLink: "https://arcticwolf.com/",
+      date: "2024",
+    },
+    imageData: {
+      url: "/company/ArcticWolfNetworks.svg",
+      alt: "Arctic Wolf Networks Logo",
+    },
+    tasks: [
+      "Built a Chrome extension for ZenDesk, reducing support team handling time by 2-5 minutes per issue and optimizing workflow efficiency",
+      "Automated AWS deployments using CloudFormation, reducing deployment time by 80%, improving global content delivery speed by 37%, and ensuring 99.9% uptime via CloudFront and S3",
+    ],
+    idTag: "Arctic Wolf Networks",
+  },
+  {
+    companyData: {
       company: "Esri",
       jobTitle: "Software Engineer Intern",
       description: `This role involves close collaboration with product engineers, software developers, and designers to craft Esri's
