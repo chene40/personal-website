@@ -34,7 +34,7 @@ export default function AboutMePage() {
   return (
     <div className="bg-gray-900 w-full p-10">
       <div className="flex flex-col xl:flex-row justify-evenly items-center xl:items-start text-white">
-        <div className="my-8 w-full flex flex-col items-center md:w-2/3 xl:w-1/3">
+        <div className="mt-8 w-full flex flex-col items-center md:w-2/3 xl:w-1/3">
           <motion.div
             whileHover={{ scale: 1.1 }}
             className="w-2/3 bg-white rounded-full"
@@ -68,55 +68,18 @@ export default function AboutMePage() {
           <h2 className="text-5xl my-8">Eric Chen</h2>
           <div className="flex flex-col gap-y-8 leading-relaxed w-full lg:text-lg xl:w-11/12">
             <p>
-              {` Hi there! My name's Eric, and I'm currently a fourth-year
-			software engineering student at McMaster University, passionate
-			about crafting seamless and user-friendly front-end experiences.`}
+              {`Hi there! My name's Eric, and I'm a software engineer passionate about building seamless, user-friendly, and reliable applications. I've gained extensive hands-on experience with technologies including React, TypeScript, Next.js, Python, Go, Kubernetes, and AWS, contributing to a variety of complex projects across frontend, backend, and cloud-native development.`}
             </p>
             <p>
-              {`Throughout my academic journey, I've had the privilege of diving
-			into a variety of enriching internships where I've gained
-			expertise in technologies such as React, Redux, Next.js,
-			Tailwind CSS, TypeScript, and more. My design philosophy leans
-			towards cozy minimalism, and I love creating interfaces that are
-			both visually appealing and intuitive. When I'm not coding, you
-			can find me building custom mechanical keyboards, assembling
-			unique PCs, and capturing life's moments through photography
-			(check out my dedicated page!).`}
+              {`My work spans designing intuitive, minimalistic interfaces to building distributed backend systems, orchestrating CI/CD pipelines, and developing scalable cloud infrastructure. I've also integrated numerous third-party tools and platforms, enabling teams to streamline workflows, improve observability, and deliver better end-user experiences.`}
             </p>
             <p>
-              {`I'm actively seeking a 4-8 month internship opportunity commencing
-			in January 2024, as I'm set to graduate in April 2025. Additionally,
-			I'm enthusiastic about broadening my skill set to encompass a range
-			of software technologies, including backend development and mobile app
-			creation. If you're in search of a dedicated and versatile team member
-			or simply wish to engage in discussions about related interests, please
-			don't hesitate to reach out. You can find my contact information under
-			my profile, and I look forward to the opportunity of collaborating with
-			you!`}
+              {`Beyond coding, I enjoy building custom mechanical keyboards, assembling unique PCs, and capturing life's moments through photography. I'm always excited to connect with like-minded engineers, share ideas, and collaborate on impactful projects.`}
             </p>
             <p></p>
           </div>
         </div>
       </div>
-      {/* Vertical */}
-      <h1 className="text-white text-3xl italic text-center">
-        Progress Timeline
-      </h1>
-
-      {width <= 1280 && (
-        <div className="flex flex-col justify-center items-center h-full">
-          {timelineData.map((dataPoint, index) => {
-            return <VerticalTimeline key={index} dataPoint={dataPoint} />;
-          })}
-        </div>
-      )}
-      {width > 1280 && (
-        <div className="my-24 flex justify-center items-center h-full">
-          {timelineData.map((dataPoint, index) => {
-            return <HorizontalTimeline key={index} dataPoint={dataPoint} />;
-          })}
-        </div>
-      )}
     </div>
   );
 }

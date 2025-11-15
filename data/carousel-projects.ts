@@ -21,7 +21,6 @@ const carouselProjects = [
       "node",
       "firebase",
       "figma",
-      "googlemaps",
     ],
     projectLink: "https://github.com/chene40/Poolber/tree/main",
     githubLink:
@@ -62,7 +61,7 @@ const carouselProjects = [
 	  you've beaten your old record via the "Stats" page. Check the demo video out for a quick run through of the game!`,
     additionalInfo: `This project was created as an initial dive into the React/Node ecosystem and was deployed via Vercel. For additional 
 	information regarding implementation specifics, click the "View the Source Code" button below.`,
-    techStack: ["html", "css", "javascript", "react", "vercel"],
+    techStack: ["html", "css", "javascript", "react"],
     projectLink: "https://tenzies-chene40-mcmasterca.vercel.app/",
     githubLink: "https://github.com/chene40/Tenzies",
     demoVideo:
@@ -90,7 +89,6 @@ const carouselProjects = [
       "react",
       "next",
       "tailwindcss",
-      "vercel",
     ],
     projectLink: "/",
     githubLink: "https://github.com/chene40/personal-website",
